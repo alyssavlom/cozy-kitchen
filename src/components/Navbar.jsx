@@ -11,6 +11,7 @@ function Navbar() {
                 <nav className="nav-links">
                     <a href="#home">Home</a>
                     <a href="#discover">Discover</a>
+                    <a href="#crew">Meet the Crew</a>
                     <a href="#community">Community</a>
                     <a href="#myCookbook">My CookBook</a>
                     <button className="signin-button"type="button">Sign In</button>
