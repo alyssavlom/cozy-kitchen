@@ -1,5 +1,4 @@
 import "../styles/Hero.css";
-import pandaImage from "../assets/illustrations/main-standing.png";
 
 
 function Hero() {
@@ -33,13 +32,6 @@ function Hero() {
           </button>
         </div>
 
-      </div>
-
-      <div className="hero-image">
-        <img
-            src={pandaImage}
-            alt="Panda Chef waving hello"
-        />
       </div>
 
     </section>
